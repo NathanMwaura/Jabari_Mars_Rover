@@ -1,0 +1,47 @@
+[3.649s] Invoking command in '/home/pi/ros2_ws/src/jabari_pan_tilt_control_pkg': PYTHONPATH=/home/pi/ros2_ws/src/build/jabari_pan_tilt_control_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/jabari_pan_tilt_control_pkg build --build-base /home/pi/ros2_ws/src/build/jabari_pan_tilt_control_pkg/build install --record /home/pi/ros2_ws/src/build/jabari_pan_tilt_control_pkg/install.log --single-version-externally-managed install_data
+[4.430s] /home/pi/.local/lib/python3.10/site-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+[4.430s]   warnings.warn(msg)
+[4.938s] running egg_info
+[5.019s] creating ../build/jabari_pan_tilt_control_pkg/jabari_pan_tilt_control_pkg.egg-info
+[5.020s] writing ../build/jabari_pan_tilt_control_pkg/jabari_pan_tilt_control_pkg.egg-info/PKG-INFO
+[5.023s] writing dependency_links to ../build/jabari_pan_tilt_control_pkg/jabari_pan_tilt_control_pkg.egg-info/dependency_links.txt
+[5.024s] writing entry points to ../build/jabari_pan_tilt_control_pkg/jabari_pan_tilt_control_pkg.egg-info/entry_points.txt
+[5.025s] writing requirements to ../build/jabari_pan_tilt_control_pkg/jabari_pan_tilt_control_pkg.egg-info/requires.txt
+[5.025s] writing top-level names to ../build/jabari_pan_tilt_control_pkg/jabari_pan_tilt_control_pkg.egg-info/top_level.txt
+[5.026s] writing manifest file '../build/jabari_pan_tilt_control_pkg/jabari_pan_tilt_control_pkg.egg-info/SOURCES.txt'
+[5.197s] reading manifest file '../build/jabari_pan_tilt_control_pkg/jabari_pan_tilt_control_pkg.egg-info/SOURCES.txt'
+[5.203s] writing manifest file '../build/jabari_pan_tilt_control_pkg/jabari_pan_tilt_control_pkg.egg-info/SOURCES.txt'
+[5.204s] running build
+[5.204s] running build_py
+[5.205s] creating /home/pi/ros2_ws/src/build/jabari_pan_tilt_control_pkg/build/lib/jabari_pan_tilt_control_pkg
+[5.206s] copying jabari_pan_tilt_control_pkg/mock_gpio.py -> /home/pi/ros2_ws/src/build/jabari_pan_tilt_control_pkg/build/lib/jabari_pan_tilt_control_pkg
+[5.216s] copying jabari_pan_tilt_control_pkg/__init__.py -> /home/pi/ros2_ws/src/build/jabari_pan_tilt_control_pkg/build/lib/jabari_pan_tilt_control_pkg
+[5.218s] copying jabari_pan_tilt_control_pkg/mock_rpi_global.py -> /home/pi/ros2_ws/src/build/jabari_pan_tilt_control_pkg/build/lib/jabari_pan_tilt_control_pkg
+[5.220s] copying jabari_pan_tilt_control_pkg/servo_node.py -> /home/pi/ros2_ws/src/build/jabari_pan_tilt_control_pkg/build/lib/jabari_pan_tilt_control_pkg
+[5.223s] copying jabari_pan_tilt_control_pkg/keyboard_servo_control_node.py -> /home/pi/ros2_ws/src/build/jabari_pan_tilt_control_pkg/build/lib/jabari_pan_tilt_control_pkg
+[5.226s] running install
+[5.247s] running install_lib
+[5.330s] creating /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/lib/python3.10/site-packages/jabari_pan_tilt_control_pkg
+[5.331s] copying /home/pi/ros2_ws/src/build/jabari_pan_tilt_control_pkg/build/lib/jabari_pan_tilt_control_pkg/mock_gpio.py -> /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/lib/python3.10/site-packages/jabari_pan_tilt_control_pkg
+[5.332s] copying /home/pi/ros2_ws/src/build/jabari_pan_tilt_control_pkg/build/lib/jabari_pan_tilt_control_pkg/__init__.py -> /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/lib/python3.10/site-packages/jabari_pan_tilt_control_pkg
+[5.333s] copying /home/pi/ros2_ws/src/build/jabari_pan_tilt_control_pkg/build/lib/jabari_pan_tilt_control_pkg/mock_rpi_global.py -> /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/lib/python3.10/site-packages/jabari_pan_tilt_control_pkg
+[5.334s] copying /home/pi/ros2_ws/src/build/jabari_pan_tilt_control_pkg/build/lib/jabari_pan_tilt_control_pkg/servo_node.py -> /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/lib/python3.10/site-packages/jabari_pan_tilt_control_pkg
+[5.335s] copying /home/pi/ros2_ws/src/build/jabari_pan_tilt_control_pkg/build/lib/jabari_pan_tilt_control_pkg/keyboard_servo_control_node.py -> /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/lib/python3.10/site-packages/jabari_pan_tilt_control_pkg
+[5.338s] byte-compiling /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/lib/python3.10/site-packages/jabari_pan_tilt_control_pkg/mock_gpio.py to mock_gpio.cpython-310.pyc
+[5.341s] byte-compiling /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/lib/python3.10/site-packages/jabari_pan_tilt_control_pkg/__init__.py to __init__.cpython-310.pyc
+[5.342s] byte-compiling /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/lib/python3.10/site-packages/jabari_pan_tilt_control_pkg/mock_rpi_global.py to mock_rpi_global.cpython-310.pyc
+[5.344s] byte-compiling /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/lib/python3.10/site-packages/jabari_pan_tilt_control_pkg/servo_node.py to servo_node.cpython-310.pyc
+[5.347s] byte-compiling /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/lib/python3.10/site-packages/jabari_pan_tilt_control_pkg/keyboard_servo_control_node.py to keyboard_servo_control_node.cpython-310.pyc
+[5.350s] running install_data
+[5.351s] creating /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/share/ament_index/resource_index/packages
+[5.352s] copying resource/jabari_pan_tilt_control_pkg -> /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/share/ament_index/resource_index/packages
+[5.354s] copying package.xml -> /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/share/jabari_pan_tilt_control_pkg
+[5.355s] running install_egg_info
+[5.443s] Copying ../build/jabari_pan_tilt_control_pkg/jabari_pan_tilt_control_pkg.egg-info to /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/lib/python3.10/site-packages/jabari_pan_tilt_control_pkg-0.0.0-py3.10.egg-info
+[5.449s] running install_scripts
+[5.621s] Installing keyboard_servo_control_node script to /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/lib/jabari_pan_tilt_control_pkg
+[5.622s] Installing mock_gpio script to /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/lib/jabari_pan_tilt_control_pkg
+[5.623s] Installing mock_rpi_global script to /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/lib/jabari_pan_tilt_control_pkg
+[5.623s] Installing servo_node script to /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/lib/jabari_pan_tilt_control_pkg
+[5.626s] writing list of installed files to '/home/pi/ros2_ws/src/build/jabari_pan_tilt_control_pkg/install.log'
+[5.744s] Invoked command in '/home/pi/ros2_ws/src/jabari_pan_tilt_control_pkg' returned '0': PYTHONPATH=/home/pi/ros2_ws/src/build/jabari_pan_tilt_control_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/jabari_pan_tilt_control_pkg build --build-base /home/pi/ros2_ws/src/build/jabari_pan_tilt_control_pkg/build install --record /home/pi/ros2_ws/src/build/jabari_pan_tilt_control_pkg/install.log --single-version-externally-managed install_data

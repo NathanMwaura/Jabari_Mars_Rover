@@ -1,0 +1,105 @@
+[0.000000] (-) TimerEvent: {}
+[0.001652] (-) JobUnselected: {'identifier': 'camera_publisher_pkg'}
+[0.002268] (-) JobUnselected: {'identifier': 'jabari_pan_tilt_control_pkg'}
+[0.002366] (-) JobUnselected: {'identifier': 'motor_control_pkg'}
+[0.002455] (-) JobUnselected: {'identifier': 'yolo_image_processor'}
+[0.002551] (jabari_dht11_control_pkg) JobQueued: {'identifier': 'jabari_dht11_control_pkg', 'dependencies': OrderedDict()}
+[0.002649] (jabari_dht11_control_pkg) JobStarted: {'identifier': 'jabari_dht11_control_pkg'}
+[0.098904] (-) TimerEvent: {}
+[0.199530] (-) TimerEvent: {}
+[0.300150] (-) TimerEvent: {}
+[0.400857] (-) TimerEvent: {}
+[0.501507] (-) TimerEvent: {}
+[0.602141] (-) TimerEvent: {}
+[0.702762] (-) TimerEvent: {}
+[0.803363] (-) TimerEvent: {}
+[0.903984] (-) TimerEvent: {}
+[1.004974] (-) TimerEvent: {}
+[1.105757] (-) TimerEvent: {}
+[1.206721] (-) TimerEvent: {}
+[1.307376] (-) TimerEvent: {}
+[1.408027] (-) TimerEvent: {}
+[1.508776] (-) TimerEvent: {}
+[1.609489] (-) TimerEvent: {}
+[1.710170] (-) TimerEvent: {}
+[1.810948] (-) TimerEvent: {}
+[1.911577] (-) TimerEvent: {}
+[2.012207] (-) TimerEvent: {}
+[2.112864] (-) TimerEvent: {}
+[2.213466] (-) TimerEvent: {}
+[2.314085] (-) TimerEvent: {}
+[2.414720] (-) TimerEvent: {}
+[2.515323] (-) TimerEvent: {}
+[2.615930] (-) TimerEvent: {}
+[2.716559] (-) TimerEvent: {}
+[2.817162] (-) TimerEvent: {}
+[2.917795] (-) TimerEvent: {}
+[3.018403] (-) TimerEvent: {}
+[3.119126] (-) TimerEvent: {}
+[3.220329] (-) TimerEvent: {}
+[3.234594] (jabari_dht11_control_pkg) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../build/jabari_dht11_control_pkg', 'build', '--build-base', '/home/pi/ros2_ws/src/build/jabari_dht11_control_pkg/build', 'install', '--record', '/home/pi/ros2_ws/src/build/jabari_dht11_control_pkg/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/pi/ros2_ws/src/jabari_dht11_control_pkg', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'pi', 'SSH_CLIENT': '192.168.85.65 56782 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib', 'MOTD_SHOWN': 'pam', 'HOME': '/home/pi', 'OLDPWD': '/home/pi/ros2_ws/src/jabari_dht11_control_pkg/jabari_dht11_control_pkg', 'SSH_TTY': '/dev/pts/2', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLCON_PREFIX_PATH': '/home/pi/ros2_ws/install:/home/pi/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'pi', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '6', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/home/pi/.local/bin:/home/pi/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'AMENT_PREFIX_PATH': '/home/pi/ros2_ws/install/yolo_image_processor:/home/pi/ros2_ws/install/motor_control_pkg:/home/pi/ros2_ws/install/jabari_pan_tilt_control_pkg:/home/pi/ros2_ws/install/jabari_dht11_control_pkg:/home/pi/ros2_ws/install/camera_publisher_pkg:/home/pi/install/jabari_pan_tilt_control_pkg:/opt/ros/humble', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'PWD': '/home/pi/ros2_ws/src/build/jabari_dht11_control_pkg', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.85.65 56782 192.168.85.241 22', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/pi/ros2_ws/src/build/jabari_dht11_control_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi/ros2_ws/src/install/jabari_dht11_control_pkg/lib/python3.10/site-packages:/home/pi/ros2_ws/install/yolo_image_processor/lib/python3.10/site-packages:/home/pi/ros2_ws/install/motor_control_pkg/lib/python3.10/site-packages:/home/pi/ros2_ws/install/jabari_pan_tilt_control_pkg/lib/python3.10/site-packages:/home/pi/ros2_ws/install/jabari_dht11_control_pkg/lib/python3.10/site-packages:/home/pi/ros2_ws/install/camera_publisher_pkg/lib/python3.10/site-packages:/home/pi/install/jabari_pan_tilt_control_pkg/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1'}, 'shell': False}
+[3.320478] (-) TimerEvent: {}
+[3.421305] (-) TimerEvent: {}
+[3.522267] (-) TimerEvent: {}
+[3.622875] (-) TimerEvent: {}
+[3.723481] (-) TimerEvent: {}
+[3.824107] (-) TimerEvent: {}
+[3.924800] (-) TimerEvent: {}
+[4.025401] (-) TimerEvent: {}
+[4.045611] (jabari_dht11_control_pkg) StderrLine: {'line': b"/home/pi/.local/lib/python3.10/site-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'\n"}
+[4.046322] (jabari_dht11_control_pkg) StderrLine: {'line': b'  warnings.warn(msg)\n'}
+[4.125551] (-) TimerEvent: {}
+[4.226204] (-) TimerEvent: {}
+[4.326842] (-) TimerEvent: {}
+[4.427447] (-) TimerEvent: {}
+[4.528313] (-) TimerEvent: {}
+[4.564867] (jabari_dht11_control_pkg) StdoutLine: {'line': b'running egg_info\n'}
+[4.628510] (-) TimerEvent: {}
+[4.649192] (jabari_dht11_control_pkg) StdoutLine: {'line': b'creating ../build/jabari_dht11_control_pkg/jabari_dht11_control_pkg.egg-info\n'}
+[4.649984] (jabari_dht11_control_pkg) StdoutLine: {'line': b'writing ../build/jabari_dht11_control_pkg/jabari_dht11_control_pkg.egg-info/PKG-INFO\n'}
+[4.652240] (jabari_dht11_control_pkg) StdoutLine: {'line': b'writing dependency_links to ../build/jabari_dht11_control_pkg/jabari_dht11_control_pkg.egg-info/dependency_links.txt\n'}
+[4.653454] (jabari_dht11_control_pkg) StdoutLine: {'line': b'writing entry points to ../build/jabari_dht11_control_pkg/jabari_dht11_control_pkg.egg-info/entry_points.txt\n'}
+[4.654441] (jabari_dht11_control_pkg) StdoutLine: {'line': b'writing requirements to ../build/jabari_dht11_control_pkg/jabari_dht11_control_pkg.egg-info/requires.txt\n'}
+[4.655123] (jabari_dht11_control_pkg) StdoutLine: {'line': b'writing top-level names to ../build/jabari_dht11_control_pkg/jabari_dht11_control_pkg.egg-info/top_level.txt\n'}
+[4.655855] (jabari_dht11_control_pkg) StdoutLine: {'line': b"writing manifest file '../build/jabari_dht11_control_pkg/jabari_dht11_control_pkg.egg-info/SOURCES.txt'\n"}
+[4.728647] (-) TimerEvent: {}
+[4.829263] (-) TimerEvent: {}
+[4.831239] (jabari_dht11_control_pkg) StdoutLine: {'line': b"reading manifest file '../build/jabari_dht11_control_pkg/jabari_dht11_control_pkg.egg-info/SOURCES.txt'\n"}
+[4.836825] (jabari_dht11_control_pkg) StdoutLine: {'line': b"writing manifest file '../build/jabari_dht11_control_pkg/jabari_dht11_control_pkg.egg-info/SOURCES.txt'\n"}
+[4.837627] (jabari_dht11_control_pkg) StdoutLine: {'line': b'running build\n'}
+[4.838149] (jabari_dht11_control_pkg) StdoutLine: {'line': b'running build_py\n'}
+[4.838892] (jabari_dht11_control_pkg) StdoutLine: {'line': b'creating /home/pi/ros2_ws/src/build/jabari_dht11_control_pkg/build/lib/jabari_dht11_control_pkg\n'}
+[4.840024] (jabari_dht11_control_pkg) StdoutLine: {'line': b'copying jabari_dht11_control_pkg/dht11_node.py -> /home/pi/ros2_ws/src/build/jabari_dht11_control_pkg/build/lib/jabari_dht11_control_pkg\n'}
+[4.841423] (jabari_dht11_control_pkg) StdoutLine: {'line': b'copying jabari_dht11_control_pkg/jabari_fan_control_node.py -> /home/pi/ros2_ws/src/build/jabari_dht11_control_pkg/build/lib/jabari_dht11_control_pkg\n'}
+[4.842419] (jabari_dht11_control_pkg) StdoutLine: {'line': b'copying jabari_dht11_control_pkg/__init__.py -> /home/pi/ros2_ws/src/build/jabari_dht11_control_pkg/build/lib/jabari_dht11_control_pkg\n'}
+[4.843391] (jabari_dht11_control_pkg) StdoutLine: {'line': b'copying jabari_dht11_control_pkg/mock_adafruit_dht.py -> /home/pi/ros2_ws/src/build/jabari_dht11_control_pkg/build/lib/jabari_dht11_control_pkg\n'}
+[4.845278] (jabari_dht11_control_pkg) StdoutLine: {'line': b'running install\n'}
+[4.863628] (jabari_dht11_control_pkg) StdoutLine: {'line': b'running install_lib\n'}
+[4.929399] (-) TimerEvent: {}
+[4.949506] (jabari_dht11_control_pkg) StdoutLine: {'line': b'creating /home/pi/ros2_ws/src/install/jabari_dht11_control_pkg/lib/python3.10/site-packages/jabari_dht11_control_pkg\n'}
+[4.950290] (jabari_dht11_control_pkg) StdoutLine: {'line': b'copying /home/pi/ros2_ws/src/build/jabari_dht11_control_pkg/build/lib/jabari_dht11_control_pkg/dht11_node.py -> /home/pi/ros2_ws/src/install/jabari_dht11_control_pkg/lib/python3.10/site-packages/jabari_dht11_control_pkg\n'}
+[4.951411] (jabari_dht11_control_pkg) StdoutLine: {'line': b'copying /home/pi/ros2_ws/src/build/jabari_dht11_control_pkg/build/lib/jabari_dht11_control_pkg/jabari_fan_control_node.py -> /home/pi/ros2_ws/src/install/jabari_dht11_control_pkg/lib/python3.10/site-packages/jabari_dht11_control_pkg\n'}
+[4.952487] (jabari_dht11_control_pkg) StdoutLine: {'line': b'copying /home/pi/ros2_ws/src/build/jabari_dht11_control_pkg/build/lib/jabari_dht11_control_pkg/__init__.py -> /home/pi/ros2_ws/src/install/jabari_dht11_control_pkg/lib/python3.10/site-packages/jabari_dht11_control_pkg\n'}
+[4.953611] (jabari_dht11_control_pkg) StdoutLine: {'line': b'copying /home/pi/ros2_ws/src/build/jabari_dht11_control_pkg/build/lib/jabari_dht11_control_pkg/mock_adafruit_dht.py -> /home/pi/ros2_ws/src/install/jabari_dht11_control_pkg/lib/python3.10/site-packages/jabari_dht11_control_pkg\n'}
+[4.956872] (jabari_dht11_control_pkg) StdoutLine: {'line': b'byte-compiling /home/pi/ros2_ws/src/install/jabari_dht11_control_pkg/lib/python3.10/site-packages/jabari_dht11_control_pkg/dht11_node.py to dht11_node.cpython-310.pyc\n'}
+[4.959529] (jabari_dht11_control_pkg) StdoutLine: {'line': b'byte-compiling /home/pi/ros2_ws/src/install/jabari_dht11_control_pkg/lib/python3.10/site-packages/jabari_dht11_control_pkg/jabari_fan_control_node.py to jabari_fan_control_node.cpython-310.pyc\n'}
+[4.962284] (jabari_dht11_control_pkg) StdoutLine: {'line': b'byte-compiling /home/pi/ros2_ws/src/install/jabari_dht11_control_pkg/lib/python3.10/site-packages/jabari_dht11_control_pkg/__init__.py to __init__.cpython-310.pyc\n'}
+[4.963743] (jabari_dht11_control_pkg) StdoutLine: {'line': b'byte-compiling /home/pi/ros2_ws/src/install/jabari_dht11_control_pkg/lib/python3.10/site-packages/jabari_dht11_control_pkg/mock_adafruit_dht.py to mock_adafruit_dht.cpython-310.pyc\n'}
+[4.965453] (jabari_dht11_control_pkg) StdoutLine: {'line': b'running install_data\n'}
+[4.966493] (jabari_dht11_control_pkg) StdoutLine: {'line': b'creating /home/pi/ros2_ws/src/install/jabari_dht11_control_pkg/share/ament_index/resource_index/packages\n'}
+[4.967675] (jabari_dht11_control_pkg) StdoutLine: {'line': b'copying resource/jabari_dht11_control_pkg -> /home/pi/ros2_ws/src/install/jabari_dht11_control_pkg/share/ament_index/resource_index/packages\n'}
+[4.968995] (jabari_dht11_control_pkg) StdoutLine: {'line': b'copying package.xml -> /home/pi/ros2_ws/src/install/jabari_dht11_control_pkg/share/jabari_dht11_control_pkg\n'}
+[4.969750] (jabari_dht11_control_pkg) StdoutLine: {'line': b'running install_egg_info\n'}
+[5.029533] (-) TimerEvent: {}
+[5.059928] (jabari_dht11_control_pkg) StdoutLine: {'line': b'Copying ../build/jabari_dht11_control_pkg/jabari_dht11_control_pkg.egg-info to /home/pi/ros2_ws/src/install/jabari_dht11_control_pkg/lib/python3.10/site-packages/jabari_dht11_control_pkg-0.0.0-py3.10.egg-info\n'}
+[5.066453] (jabari_dht11_control_pkg) StdoutLine: {'line': b'running install_scripts\n'}
+[5.129676] (-) TimerEvent: {}
+[5.230289] (-) TimerEvent: {}
+[5.242482] (jabari_dht11_control_pkg) StdoutLine: {'line': b'Installing dht11_node script to /home/pi/ros2_ws/src/install/jabari_dht11_control_pkg/lib/jabari_dht11_control_pkg\n'}
+[5.243492] (jabari_dht11_control_pkg) StdoutLine: {'line': b'Installing jabari_fan_control_node script to /home/pi/ros2_ws/src/install/jabari_dht11_control_pkg/lib/jabari_dht11_control_pkg\n'}
+[5.244318] (jabari_dht11_control_pkg) StdoutLine: {'line': b'Installing mock_adafruit_dht script to /home/pi/ros2_ws/src/install/jabari_dht11_control_pkg/lib/jabari_dht11_control_pkg\n'}
+[5.246661] (jabari_dht11_control_pkg) StdoutLine: {'line': b"writing list of installed files to '/home/pi/ros2_ws/src/build/jabari_dht11_control_pkg/install.log'\n"}
+[5.330585] (-) TimerEvent: {}
+[5.366528] (jabari_dht11_control_pkg) CommandEnded: {'returncode': 0}
+[5.415855] (jabari_dht11_control_pkg) JobEnded: {'identifier': 'jabari_dht11_control_pkg', 'rc': 0}
+[5.418597] (-) EventReactorShutdown: {}

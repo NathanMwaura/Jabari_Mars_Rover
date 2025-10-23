@@ -1,0 +1,10 @@
+[3.192s] Invoking command in '/home/pi/ros2_ws/src/build/motor_control_pkg': PYTHONPATH=/home/pi/ros2_ws/src/build/motor_control_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi/ros2_ws/src/install/motor_control_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/pi/ros2_ws/src/build/motor_control_pkg/build --no-deps symlink_data
+[3.986s] /home/pi/.local/lib/python3.10/site-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+[3.987s]   warnings.warn(msg)
+[4.229s] usage: setup.py [global_opts] cmd1 [cmd1_opts] [cmd2 [cmd2_opts] ...]
+[4.230s]    or: setup.py --help [cmd1 cmd2 ...]
+[4.230s]    or: setup.py --help-commands
+[4.232s]    or: setup.py cmd --help
+[4.232s] 
+[4.233s] error: option --editable not recognized
+[4.351s] Invoked command in '/home/pi/ros2_ws/src/build/motor_control_pkg' returned '1': PYTHONPATH=/home/pi/ros2_ws/src/build/motor_control_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi/ros2_ws/src/install/motor_control_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/pi/ros2_ws/src/build/motor_control_pkg/build --no-deps symlink_data

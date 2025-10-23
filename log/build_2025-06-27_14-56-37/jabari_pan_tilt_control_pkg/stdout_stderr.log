@@ -1,0 +1,45 @@
+/home/pi/.local/lib/python3.10/site-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+  warnings.warn(msg)
+running egg_info
+creating ../build/jabari_pan_tilt_control_pkg/jabari_pan_tilt_control_pkg.egg-info
+writing ../build/jabari_pan_tilt_control_pkg/jabari_pan_tilt_control_pkg.egg-info/PKG-INFO
+writing dependency_links to ../build/jabari_pan_tilt_control_pkg/jabari_pan_tilt_control_pkg.egg-info/dependency_links.txt
+writing entry points to ../build/jabari_pan_tilt_control_pkg/jabari_pan_tilt_control_pkg.egg-info/entry_points.txt
+writing requirements to ../build/jabari_pan_tilt_control_pkg/jabari_pan_tilt_control_pkg.egg-info/requires.txt
+writing top-level names to ../build/jabari_pan_tilt_control_pkg/jabari_pan_tilt_control_pkg.egg-info/top_level.txt
+writing manifest file '../build/jabari_pan_tilt_control_pkg/jabari_pan_tilt_control_pkg.egg-info/SOURCES.txt'
+reading manifest file '../build/jabari_pan_tilt_control_pkg/jabari_pan_tilt_control_pkg.egg-info/SOURCES.txt'
+writing manifest file '../build/jabari_pan_tilt_control_pkg/jabari_pan_tilt_control_pkg.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/pi/ros2_ws/src/build/jabari_pan_tilt_control_pkg/build/lib/jabari_pan_tilt_control_pkg
+copying jabari_pan_tilt_control_pkg/mock_gpio.py -> /home/pi/ros2_ws/src/build/jabari_pan_tilt_control_pkg/build/lib/jabari_pan_tilt_control_pkg
+copying jabari_pan_tilt_control_pkg/__init__.py -> /home/pi/ros2_ws/src/build/jabari_pan_tilt_control_pkg/build/lib/jabari_pan_tilt_control_pkg
+copying jabari_pan_tilt_control_pkg/mock_rpi_global.py -> /home/pi/ros2_ws/src/build/jabari_pan_tilt_control_pkg/build/lib/jabari_pan_tilt_control_pkg
+copying jabari_pan_tilt_control_pkg/servo_node.py -> /home/pi/ros2_ws/src/build/jabari_pan_tilt_control_pkg/build/lib/jabari_pan_tilt_control_pkg
+copying jabari_pan_tilt_control_pkg/keyboard_servo_control_node.py -> /home/pi/ros2_ws/src/build/jabari_pan_tilt_control_pkg/build/lib/jabari_pan_tilt_control_pkg
+running install
+running install_lib
+creating /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/lib/python3.10/site-packages/jabari_pan_tilt_control_pkg
+copying /home/pi/ros2_ws/src/build/jabari_pan_tilt_control_pkg/build/lib/jabari_pan_tilt_control_pkg/mock_gpio.py -> /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/lib/python3.10/site-packages/jabari_pan_tilt_control_pkg
+copying /home/pi/ros2_ws/src/build/jabari_pan_tilt_control_pkg/build/lib/jabari_pan_tilt_control_pkg/__init__.py -> /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/lib/python3.10/site-packages/jabari_pan_tilt_control_pkg
+copying /home/pi/ros2_ws/src/build/jabari_pan_tilt_control_pkg/build/lib/jabari_pan_tilt_control_pkg/mock_rpi_global.py -> /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/lib/python3.10/site-packages/jabari_pan_tilt_control_pkg
+copying /home/pi/ros2_ws/src/build/jabari_pan_tilt_control_pkg/build/lib/jabari_pan_tilt_control_pkg/servo_node.py -> /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/lib/python3.10/site-packages/jabari_pan_tilt_control_pkg
+copying /home/pi/ros2_ws/src/build/jabari_pan_tilt_control_pkg/build/lib/jabari_pan_tilt_control_pkg/keyboard_servo_control_node.py -> /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/lib/python3.10/site-packages/jabari_pan_tilt_control_pkg
+byte-compiling /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/lib/python3.10/site-packages/jabari_pan_tilt_control_pkg/mock_gpio.py to mock_gpio.cpython-310.pyc
+byte-compiling /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/lib/python3.10/site-packages/jabari_pan_tilt_control_pkg/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/lib/python3.10/site-packages/jabari_pan_tilt_control_pkg/mock_rpi_global.py to mock_rpi_global.cpython-310.pyc
+byte-compiling /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/lib/python3.10/site-packages/jabari_pan_tilt_control_pkg/servo_node.py to servo_node.cpython-310.pyc
+byte-compiling /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/lib/python3.10/site-packages/jabari_pan_tilt_control_pkg/keyboard_servo_control_node.py to keyboard_servo_control_node.cpython-310.pyc
+running install_data
+creating /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/share/ament_index/resource_index/packages
+copying resource/jabari_pan_tilt_control_pkg -> /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/share/ament_index/resource_index/packages
+copying package.xml -> /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/share/jabari_pan_tilt_control_pkg
+running install_egg_info
+Copying ../build/jabari_pan_tilt_control_pkg/jabari_pan_tilt_control_pkg.egg-info to /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/lib/python3.10/site-packages/jabari_pan_tilt_control_pkg-0.0.0-py3.10.egg-info
+running install_scripts
+Installing keyboard_servo_control_node script to /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/lib/jabari_pan_tilt_control_pkg
+Installing mock_gpio script to /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/lib/jabari_pan_tilt_control_pkg
+Installing mock_rpi_global script to /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/lib/jabari_pan_tilt_control_pkg
+Installing servo_node script to /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/lib/jabari_pan_tilt_control_pkg
+writing list of installed files to '/home/pi/ros2_ws/src/build/jabari_pan_tilt_control_pkg/install.log'

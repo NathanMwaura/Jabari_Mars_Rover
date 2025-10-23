@@ -35,7 +35,7 @@ setup(
     maintainer_email='nathanwaweru75@gmail.com',
     description='Manual control node for JABARI Mars Rover',
     license='MIT',
-    tests_require=['pytest'],
+    extras_require={'test': ['pytest']},
     entry_points={
         'console_scripts': [
             'manual_control_node = manual_control.manual_control_node:main',
@@ -45,7 +45,6 @@ setup(
      classifiers=[
         'Development Status :: 5 - Production/Stable',
         'Intended Audience :: Developers',
-        'License :: OSI Approved :: MIT License',
         'Programming Language :: Python :: 3',
         'Programming Language :: Python :: 3.8',
         'Programming Language :: Python :: 3.9',

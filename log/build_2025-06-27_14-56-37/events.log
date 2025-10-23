@@ -1,0 +1,112 @@
+[0.000000] (-) TimerEvent: {}
+[0.001422] (-) JobUnselected: {'identifier': 'jabari_dht11_control_pkg'}
+[0.001687] (-) JobUnselected: {'identifier': 'motor_control_pkg'}
+[0.001999] (-) JobUnselected: {'identifier': 'yolo_image_processor'}
+[0.002183] (jabari_pan_tilt_control_pkg) JobQueued: {'identifier': 'jabari_pan_tilt_control_pkg', 'dependencies': OrderedDict()}
+[0.002302] (jabari_pan_tilt_control_pkg) JobStarted: {'identifier': 'jabari_pan_tilt_control_pkg'}
+[0.097932] (-) TimerEvent: {}
+[0.198666] (-) TimerEvent: {}
+[0.299406] (-) TimerEvent: {}
+[0.400035] (-) TimerEvent: {}
+[0.500692] (-) TimerEvent: {}
+[0.601340] (-) TimerEvent: {}
+[0.702008] (-) TimerEvent: {}
+[0.802615] (-) TimerEvent: {}
+[0.903229] (-) TimerEvent: {}
+[1.003865] (-) TimerEvent: {}
+[1.104573] (-) TimerEvent: {}
+[1.205482] (-) TimerEvent: {}
+[1.306182] (-) TimerEvent: {}
+[1.406898] (-) TimerEvent: {}
+[1.507623] (-) TimerEvent: {}
+[1.608365] (-) TimerEvent: {}
+[1.709307] (-) TimerEvent: {}
+[1.809979] (-) TimerEvent: {}
+[1.910569] (-) TimerEvent: {}
+[2.011173] (-) TimerEvent: {}
+[2.111835] (-) TimerEvent: {}
+[2.212439] (-) TimerEvent: {}
+[2.313187] (-) TimerEvent: {}
+[2.413903] (-) TimerEvent: {}
+[2.514671] (-) TimerEvent: {}
+[2.615551] (-) TimerEvent: {}
+[2.716185] (-) TimerEvent: {}
+[2.816787] (-) TimerEvent: {}
+[2.917396] (-) TimerEvent: {}
+[3.017995] (-) TimerEvent: {}
+[3.118626] (-) TimerEvent: {}
+[3.219231] (-) TimerEvent: {}
+[3.319886] (-) TimerEvent: {}
+[3.420897] (-) TimerEvent: {}
+[3.521930] (-) TimerEvent: {}
+[3.623046] (-) TimerEvent: {}
+[3.647924] (jabari_pan_tilt_control_pkg) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../build/jabari_pan_tilt_control_pkg', 'build', '--build-base', '/home/pi/ros2_ws/src/build/jabari_pan_tilt_control_pkg/build', 'install', '--record', '/home/pi/ros2_ws/src/build/jabari_pan_tilt_control_pkg/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/pi/ros2_ws/src/jabari_pan_tilt_control_pkg', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'pi', 'SSH_CLIENT': '192.168.85.65 59850 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib', 'MOTD_SHOWN': 'pam', 'HOME': '/home/pi', 'OLDPWD': '/home/pi', 'SSH_TTY': '/dev/pts/0', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLCON_PREFIX_PATH': '/home/pi/ros2_ws/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'pi', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '1', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/home/pi/.local/bin:/home/pi/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'AMENT_PREFIX_PATH': '/home/pi/ros2_ws/install/yolo_image_processor:/home/pi/ros2_ws/install/motor_control_pkg:/home/pi/ros2_ws/install/jabari_dht11_control_pkg:/opt/ros/humble', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'PWD': '/home/pi/ros2_ws/src/build/jabari_pan_tilt_control_pkg', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.85.65 59850 192.168.85.241 22', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/pi/ros2_ws/src/build/jabari_pan_tilt_control_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/lib/python3.10/site-packages:/home/pi/ros2_ws/install/yolo_image_processor/lib/python3.10/site-packages:/home/pi/ros2_ws/install/motor_control_pkg/lib/python3.10/site-packages:/home/pi/ros2_ws/install/jabari_dht11_control_pkg/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1'}, 'shell': False}
+[3.723201] (-) TimerEvent: {}
+[3.824050] (-) TimerEvent: {}
+[3.925023] (-) TimerEvent: {}
+[4.025846] (-) TimerEvent: {}
+[4.126498] (-) TimerEvent: {}
+[4.227186] (-) TimerEvent: {}
+[4.327949] (-) TimerEvent: {}
+[4.428840] (-) TimerEvent: {}
+[4.431331] (jabari_pan_tilt_control_pkg) StderrLine: {'line': b"/home/pi/.local/lib/python3.10/site-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'\n"}
+[4.432052] (jabari_pan_tilt_control_pkg) StderrLine: {'line': b'  warnings.warn(msg)\n'}
+[4.528989] (-) TimerEvent: {}
+[4.629622] (-) TimerEvent: {}
+[4.730218] (-) TimerEvent: {}
+[4.830821] (-) TimerEvent: {}
+[4.931467] (-) TimerEvent: {}
+[4.940080] (jabari_pan_tilt_control_pkg) StdoutLine: {'line': b'running egg_info\n'}
+[5.021383] (jabari_pan_tilt_control_pkg) StdoutLine: {'line': b'creating ../build/jabari_pan_tilt_control_pkg/jabari_pan_tilt_control_pkg.egg-info\n'}
+[5.022154] (jabari_pan_tilt_control_pkg) StdoutLine: {'line': b'writing ../build/jabari_pan_tilt_control_pkg/jabari_pan_tilt_control_pkg.egg-info/PKG-INFO\n'}
+[5.024515] (jabari_pan_tilt_control_pkg) StdoutLine: {'line': b'writing dependency_links to ../build/jabari_pan_tilt_control_pkg/jabari_pan_tilt_control_pkg.egg-info/dependency_links.txt\n'}
+[5.025595] (jabari_pan_tilt_control_pkg) StdoutLine: {'line': b'writing entry points to ../build/jabari_pan_tilt_control_pkg/jabari_pan_tilt_control_pkg.egg-info/entry_points.txt\n'}
+[5.026583] (jabari_pan_tilt_control_pkg) StdoutLine: {'line': b'writing requirements to ../build/jabari_pan_tilt_control_pkg/jabari_pan_tilt_control_pkg.egg-info/requires.txt\n'}
+[5.027282] (jabari_pan_tilt_control_pkg) StdoutLine: {'line': b'writing top-level names to ../build/jabari_pan_tilt_control_pkg/jabari_pan_tilt_control_pkg.egg-info/top_level.txt\n'}
+[5.028160] (jabari_pan_tilt_control_pkg) StdoutLine: {'line': b"writing manifest file '../build/jabari_pan_tilt_control_pkg/jabari_pan_tilt_control_pkg.egg-info/SOURCES.txt'\n"}
+[5.031592] (-) TimerEvent: {}
+[5.132193] (-) TimerEvent: {}
+[5.199172] (jabari_pan_tilt_control_pkg) StdoutLine: {'line': b"reading manifest file '../build/jabari_pan_tilt_control_pkg/jabari_pan_tilt_control_pkg.egg-info/SOURCES.txt'\n"}
+[5.205212] (jabari_pan_tilt_control_pkg) StdoutLine: {'line': b"writing manifest file '../build/jabari_pan_tilt_control_pkg/jabari_pan_tilt_control_pkg.egg-info/SOURCES.txt'\n"}
+[5.206028] (jabari_pan_tilt_control_pkg) StdoutLine: {'line': b'running build\n'}
+[5.206539] (jabari_pan_tilt_control_pkg) StdoutLine: {'line': b'running build_py\n'}
+[5.207324] (jabari_pan_tilt_control_pkg) StdoutLine: {'line': b'creating /home/pi/ros2_ws/src/build/jabari_pan_tilt_control_pkg/build/lib/jabari_pan_tilt_control_pkg\n'}
+[5.208507] (jabari_pan_tilt_control_pkg) StdoutLine: {'line': b'copying jabari_pan_tilt_control_pkg/mock_gpio.py -> /home/pi/ros2_ws/src/build/jabari_pan_tilt_control_pkg/build/lib/jabari_pan_tilt_control_pkg\n'}
+[5.218149] (jabari_pan_tilt_control_pkg) StdoutLine: {'line': b'copying jabari_pan_tilt_control_pkg/__init__.py -> /home/pi/ros2_ws/src/build/jabari_pan_tilt_control_pkg/build/lib/jabari_pan_tilt_control_pkg\n'}
+[5.219525] (jabari_pan_tilt_control_pkg) StdoutLine: {'line': b'copying jabari_pan_tilt_control_pkg/mock_rpi_global.py -> /home/pi/ros2_ws/src/build/jabari_pan_tilt_control_pkg/build/lib/jabari_pan_tilt_control_pkg\n'}
+[5.221902] (jabari_pan_tilt_control_pkg) StdoutLine: {'line': b'copying jabari_pan_tilt_control_pkg/servo_node.py -> /home/pi/ros2_ws/src/build/jabari_pan_tilt_control_pkg/build/lib/jabari_pan_tilt_control_pkg\n'}
+[5.224735] (jabari_pan_tilt_control_pkg) StdoutLine: {'line': b'copying jabari_pan_tilt_control_pkg/keyboard_servo_control_node.py -> /home/pi/ros2_ws/src/build/jabari_pan_tilt_control_pkg/build/lib/jabari_pan_tilt_control_pkg\n'}
+[5.228109] (jabari_pan_tilt_control_pkg) StdoutLine: {'line': b'running install\n'}
+[5.232356] (-) TimerEvent: {}
+[5.248808] (jabari_pan_tilt_control_pkg) StdoutLine: {'line': b'running install_lib\n'}
+[5.331820] (jabari_pan_tilt_control_pkg) StdoutLine: {'line': b'creating /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/lib/python3.10/site-packages/jabari_pan_tilt_control_pkg\n'}
+[5.332476] (-) TimerEvent: {}
+[5.332924] (jabari_pan_tilt_control_pkg) StdoutLine: {'line': b'copying /home/pi/ros2_ws/src/build/jabari_pan_tilt_control_pkg/build/lib/jabari_pan_tilt_control_pkg/mock_gpio.py -> /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/lib/python3.10/site-packages/jabari_pan_tilt_control_pkg\n'}
+[5.333815] (jabari_pan_tilt_control_pkg) StdoutLine: {'line': b'copying /home/pi/ros2_ws/src/build/jabari_pan_tilt_control_pkg/build/lib/jabari_pan_tilt_control_pkg/__init__.py -> /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/lib/python3.10/site-packages/jabari_pan_tilt_control_pkg\n'}
+[5.334843] (jabari_pan_tilt_control_pkg) StdoutLine: {'line': b'copying /home/pi/ros2_ws/src/build/jabari_pan_tilt_control_pkg/build/lib/jabari_pan_tilt_control_pkg/mock_rpi_global.py -> /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/lib/python3.10/site-packages/jabari_pan_tilt_control_pkg\n'}
+[5.336063] (jabari_pan_tilt_control_pkg) StdoutLine: {'line': b'copying /home/pi/ros2_ws/src/build/jabari_pan_tilt_control_pkg/build/lib/jabari_pan_tilt_control_pkg/servo_node.py -> /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/lib/python3.10/site-packages/jabari_pan_tilt_control_pkg\n'}
+[5.337127] (jabari_pan_tilt_control_pkg) StdoutLine: {'line': b'copying /home/pi/ros2_ws/src/build/jabari_pan_tilt_control_pkg/build/lib/jabari_pan_tilt_control_pkg/keyboard_servo_control_node.py -> /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/lib/python3.10/site-packages/jabari_pan_tilt_control_pkg\n'}
+[5.340271] (jabari_pan_tilt_control_pkg) StdoutLine: {'line': b'byte-compiling /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/lib/python3.10/site-packages/jabari_pan_tilt_control_pkg/mock_gpio.py to mock_gpio.cpython-310.pyc\n'}
+[5.342954] (jabari_pan_tilt_control_pkg) StdoutLine: {'line': b'byte-compiling /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/lib/python3.10/site-packages/jabari_pan_tilt_control_pkg/__init__.py to __init__.cpython-310.pyc\n'}
+[5.344478] (jabari_pan_tilt_control_pkg) StdoutLine: {'line': b'byte-compiling /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/lib/python3.10/site-packages/jabari_pan_tilt_control_pkg/mock_rpi_global.py to mock_rpi_global.cpython-310.pyc\n'}
+[5.346156] (jabari_pan_tilt_control_pkg) StdoutLine: {'line': b'byte-compiling /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/lib/python3.10/site-packages/jabari_pan_tilt_control_pkg/servo_node.py to servo_node.cpython-310.pyc\n'}
+[5.349277] (jabari_pan_tilt_control_pkg) StdoutLine: {'line': b'byte-compiling /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/lib/python3.10/site-packages/jabari_pan_tilt_control_pkg/keyboard_servo_control_node.py to keyboard_servo_control_node.cpython-310.pyc\n'}
+[5.352213] (jabari_pan_tilt_control_pkg) StdoutLine: {'line': b'running install_data\n'}
+[5.353253] (jabari_pan_tilt_control_pkg) StdoutLine: {'line': b'creating /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/share/ament_index/resource_index/packages\n'}
+[5.354470] (jabari_pan_tilt_control_pkg) StdoutLine: {'line': b'copying resource/jabari_pan_tilt_control_pkg -> /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/share/ament_index/resource_index/packages\n'}
+[5.355831] (jabari_pan_tilt_control_pkg) StdoutLine: {'line': b'copying package.xml -> /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/share/jabari_pan_tilt_control_pkg\n'}
+[5.356599] (jabari_pan_tilt_control_pkg) StdoutLine: {'line': b'running install_egg_info\n'}
+[5.432632] (-) TimerEvent: {}
+[5.444622] (jabari_pan_tilt_control_pkg) StdoutLine: {'line': b'Copying ../build/jabari_pan_tilt_control_pkg/jabari_pan_tilt_control_pkg.egg-info to /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/lib/python3.10/site-packages/jabari_pan_tilt_control_pkg-0.0.0-py3.10.egg-info\n'}
+[5.451068] (jabari_pan_tilt_control_pkg) StdoutLine: {'line': b'running install_scripts\n'}
+[5.532790] (-) TimerEvent: {}
+[5.622782] (jabari_pan_tilt_control_pkg) StdoutLine: {'line': b'Installing keyboard_servo_control_node script to /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/lib/jabari_pan_tilt_control_pkg\n'}
+[5.623797] (jabari_pan_tilt_control_pkg) StdoutLine: {'line': b'Installing mock_gpio script to /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/lib/jabari_pan_tilt_control_pkg\n'}
+[5.624640] (jabari_pan_tilt_control_pkg) StdoutLine: {'line': b'Installing mock_rpi_global script to /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/lib/jabari_pan_tilt_control_pkg\n'}
+[5.625531] (jabari_pan_tilt_control_pkg) StdoutLine: {'line': b'Installing servo_node script to /home/pi/ros2_ws/src/install/jabari_pan_tilt_control_pkg/lib/jabari_pan_tilt_control_pkg\n'}
+[5.627925] (jabari_pan_tilt_control_pkg) StdoutLine: {'line': b"writing list of installed files to '/home/pi/ros2_ws/src/build/jabari_pan_tilt_control_pkg/install.log'\n"}
+[5.633060] (-) TimerEvent: {}
+[5.734173] (-) TimerEvent: {}
+[5.746176] (jabari_pan_tilt_control_pkg) CommandEnded: {'returncode': 0}
+[5.830122] (jabari_pan_tilt_control_pkg) JobEnded: {'identifier': 'jabari_pan_tilt_control_pkg', 'rc': 0}
+[5.833242] (-) EventReactorShutdown: {}

@@ -4,7 +4,7 @@ from launch_ros.actions import Node
 def generate_launch_description():
     return LaunchDescription([
         Node(
-            package='manual_control',
+            package='manual_control_pkg',
             executable='manual_control_node',
             name='manual_control_node',
             output='screen',
